@@ -1,13 +1,14 @@
-# llm-eval-pipeline
+<h1><a href="https://ianlyoo.github.io/llm-eval-pipeline/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/banner.dark.webp"><img alt="llm-eval-pipeline: checks an LLM or RAG setup before and after a change, and will not report an improvement nobody measured. 4 stages: synthetic QA, rule and proxy scoring, an LLM judge, lm-eval-harness. Opens the project page." src="assets/readme/banner.light.webp" width="836"></picture></a></h1>
 
 [한국어](README.ko.md)
 
 [![CI](https://github.com/ianlyoo/llm-eval-pipeline/actions/workflows/ci.yml/badge.svg)](https://github.com/ianlyoo/llm-eval-pipeline/actions/workflows/ci.yml)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Release: v0.1.0](https://img.shields.io/badge/Release-v0.1.0-blue.svg)](https://github.com/ianlyoo/llm-eval-pipeline/releases/tag/v0.1.0)
-[![Pages](https://img.shields.io/badge/Pages-live-brightgreen.svg)](https://ianlyoo.github.io/llm-eval-pipeline/)
 
-Offline Self-Evolve pipeline using synthetic data generation — evaluate before/after with Rule+LLM Judge and lm-eval harness in measured workloads.
+An offline pipeline that checks an LLM or RAG setup on synthetic questions before and after a change, and will not report an improvement nobody measured.
+
+**[Project page](https://ianlyoo.github.io/llm-eval-pipeline/)** · [MIT License](LICENSE) · [Release v0.1.0](https://github.com/ianlyoo/llm-eval-pipeline/releases/tag/v0.1.0)
+
+<a href="https://ianlyoo.github.io/llm-eval-pipeline/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/screen.dark.webp"><img alt="Pipeline, offline, before and after: 1 synthetic QA, 2 rule and proxy scoring, 3 LLM judge, optional, 4 lm-eval-harness before/after. The compare step needs 2 runs measured separately, or it exits with an error." src="assets/readme/screen.light.webp" width="836"></picture></a>
 
 > Companion repos: offline evaluation hub here, online serving at [rag-ops-console](https://github.com/ianlyoo/rag-ops-console) (VectorDB/LangGraph/RAGAS), packet generation at [signal-foundry](https://github.com/ianlyoo/signal-foundry).
 
