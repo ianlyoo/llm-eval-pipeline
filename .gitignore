@@ -1,44 +1,14 @@
-# Python
 __pycache__/
 *.py[cod]
-*.pyo
-*.pyd
 .venv/
 venv/
-env/
 *.egg-info/
 dist/
 build/
 .pytest_cache/
 .ruff_cache/
 .mypy_cache/
-
-# Data (large artifacts — keep samples only)
-data/*.jsonl
-!data/chunks.jsonl
-!data/synthetic_qa.jsonl
-data/*.parquet
-data/raw/
-out/*.log
-!out/.gitkeep
-!out/rag_baseline.log
-!out/synthetic_qa_sample.md
-!out/rule_filter_test.log
-!out/judge_reliability.log
-out/*.json
-!out/rule_report.json
-!out/metrics_report.json
-!out/baseline_metrics.json
-!out/pytorch_experiment_log.json
-out/*.jsonl
-!out/judge_scores.jsonl
-!out/disagreement_cases.jsonl
-
-# OS
+.cache/
+.env*
+out/
 .DS_Store
-Thumbs.db
-
-# IDE
-.idea/
-.vscode/
-*.swp

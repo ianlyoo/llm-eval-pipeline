@@ -1,0 +1,547 @@
+{
+  "configs": {
+    "baseline": {
+      "abstained": 216,
+      "abstention": 0.72,
+      "answerable": {
+        "all_gold": 346,
+        "attempted": 381,
+        "em": 0.6622222222222223,
+        "f1": 0.7365603086440257,
+        "mrr": 0.9322222222222222,
+        "n": 450,
+        "recall": 0.8611111111111112
+      },
+      "attempts": 465,
+      "by_mode": {
+        "distractor": {
+          "all_gold": 143,
+          "attempted": 145,
+          "em": 0.8,
+          "f1": 0.8818900671749642,
+          "mrr": 0.9266666666666666,
+          "n": 150,
+          "recall": 0.9533333333333334
+        },
+        "multi": {
+          "all_gold": 54,
+          "attempted": 89,
+          "em": 0.37333333333333335,
+          "f1": 0.4272619047619048,
+          "mrr": 0.8833333333333333,
+          "n": 150,
+          "recall": 0.6366666666666667
+        },
+        "off_topic": {
+          "abstained": 150,
+          "n": 150
+        },
+        "single": {
+          "all_gold": 149,
+          "attempted": 147,
+          "em": 0.8133333333333334,
+          "f1": 0.9005289539952078,
+          "mrr": 0.9866666666666667,
+          "n": 150,
+          "recall": 0.9933333333333333
+        },
+        "unanswerable": {
+          "abstained": 66,
+          "n": 150
+        }
+      },
+      "calls": 1,
+      "faithfulness": 0.8688172043010752,
+      "gained": 0,
+      "joint": {
+        "all": {
+          "NO": 19,
+          "YES": 319
+        },
+        "none": {
+          "NO": 4,
+          "YES": 2
+        },
+        "partial": {
+          "NO": 13,
+          "YES": 24
+        }
+      },
+      "lost": 0,
+      "n": 750,
+      "negatives": 300,
+      "outcomes": {
+        "correct": 514,
+        "distractor": 7,
+        "false_answer": 84,
+        "mismatch": 54,
+        "retrieval_miss": 17,
+        "unsupported": 5,
+        "wrong_abstention": 69
+      },
+      "p50_ms": 406.603604,
+      "p95_ms": 683.381792,
+      "query_embeddings": 1,
+      "rerank_batches": 0,
+      "rewritten": 0,
+      "supported": 404
+    },
+    "grade": {
+      "abstained": 292,
+      "abstention": 0.9733333333333334,
+      "answerable": {
+        "all_gold": 346,
+        "attempted": 195,
+        "em": 0.35555555555555557,
+        "f1": 0.39675078726680557,
+        "mrr": 0.9322222222222222,
+        "n": 450,
+        "recall": 0.8611111111111112
+      },
+      "attempts": 203,
+      "by_mode": {
+        "distractor": {
+          "all_gold": 143,
+          "attempted": 88,
+          "em": 0.4866666666666667,
+          "f1": 0.5380008998121126,
+          "mrr": 0.9266666666666666,
+          "n": 150,
+          "recall": 0.9533333333333334
+        },
+        "multi": {
+          "all_gold": 54,
+          "attempted": 45,
+          "em": 0.22666666666666666,
+          "f1": 0.2634761904761905,
+          "mrr": 0.8833333333333333,
+          "n": 150,
+          "recall": 0.6366666666666667
+        },
+        "off_topic": {
+          "abstained": 150,
+          "n": 150
+        },
+        "single": {
+          "all_gold": 149,
+          "attempted": 62,
+          "em": 0.35333333333333333,
+          "f1": 0.3887752715121136,
+          "mrr": 0.9866666666666667,
+          "n": 150,
+          "recall": 0.9933333333333333
+        },
+        "unanswerable": {
+          "abstained": 142,
+          "n": 150
+        }
+      },
+      "calls": 1.2706666666666666,
+      "faithfulness": 0.9605911330049262,
+      "gained": 76,
+      "joint": {
+        "all": {
+          "NO": 7,
+          "YES": 180
+        },
+        "none": {
+          "NO": 0,
+          "YES": 0
+        },
+        "partial": {
+          "NO": 1,
+          "YES": 7
+        }
+      },
+      "lost": 138,
+      "n": 750,
+      "negatives": 300,
+      "outcomes": {
+        "correct": 452,
+        "distractor": 0,
+        "false_answer": 8,
+        "mismatch": 30,
+        "retrieval_miss": 3,
+        "unsupported": 2,
+        "wrong_abstention": 255
+      },
+      "p50_ms": 401.0957915,
+      "p95_ms": 947.527708,
+      "query_embeddings": 1,
+      "rerank_batches": 0,
+      "rewritten": 0,
+      "supported": 195
+    },
+    "hybrid": {
+      "abstained": 220,
+      "abstention": 0.7333333333333333,
+      "answerable": {
+        "all_gold": 355,
+        "attempted": 394,
+        "em": 0.6755555555555556,
+        "f1": 0.7571446286394163,
+        "mrr": 0.9477777777777778,
+        "n": 450,
+        "recall": 0.8811111111111111
+      },
+      "attempts": 474,
+      "by_mode": {
+        "distractor": {
+          "all_gold": 145,
+          "attempted": 147,
+          "em": 0.8,
+          "f1": 0.8897885298066391,
+          "mrr": 0.9366666666666666,
+          "n": 150,
+          "recall": 0.9666666666666667
+        },
+        "multi": {
+          "all_gold": 61,
+          "attempted": 100,
+          "em": 0.41333333333333333,
+          "f1": 0.4763756613756614,
+          "mrr": 0.9166666666666666,
+          "n": 150,
+          "recall": 0.6833333333333333
+        },
+        "off_topic": {
+          "abstained": 150,
+          "n": 150
+        },
+        "single": {
+          "all_gold": 149,
+          "attempted": 147,
+          "em": 0.8133333333333334,
+          "f1": 0.9052696947359486,
+          "mrr": 0.99,
+          "n": 150,
+          "recall": 0.9933333333333333
+        },
+        "unanswerable": {
+          "abstained": 70,
+          "n": 150
+        }
+      },
+      "calls": 1,
+      "faithfulness": 0.8713080168776371,
+      "gained": 27,
+      "joint": {
+        "all": {
+          "NO": 23,
+          "YES": 326
+        },
+        "none": {
+          "NO": 4,
+          "YES": 4
+        },
+        "partial": {
+          "NO": 15,
+          "YES": 22
+        }
+      },
+      "lost": 17,
+      "n": 750,
+      "negatives": 300,
+      "outcomes": {
+        "correct": 524,
+        "distractor": 10,
+        "false_answer": 80,
+        "mismatch": 61,
+        "retrieval_miss": 15,
+        "unsupported": 4,
+        "wrong_abstention": 56
+      },
+      "p50_ms": 410.78027099999997,
+      "p95_ms": 703.796917,
+      "query_embeddings": 1,
+      "rerank_batches": 0,
+      "rewritten": 0,
+      "supported": 413
+    },
+    "rerank": {
+      "abstained": 214,
+      "abstention": 0.7133333333333334,
+      "answerable": {
+        "all_gold": 362,
+        "attempted": 398,
+        "em": 0.6755555555555556,
+        "f1": 0.761626156533225,
+        "mrr": 0.9655555555555555,
+        "n": 450,
+        "recall": 0.8877777777777778
+      },
+      "attempts": 484,
+      "by_mode": {
+        "distractor": {
+          "all_gold": 145,
+          "attempted": 147,
+          "em": 0.7933333333333333,
+          "f1": 0.8905612950530887,
+          "mrr": 0.9666666666666667,
+          "n": 150,
+          "recall": 0.9666666666666667
+        },
+        "multi": {
+          "all_gold": 69,
+          "attempted": 104,
+          "em": 0.44,
+          "f1": 0.5077063492063492,
+          "mrr": 0.9433333333333334,
+          "n": 150,
+          "recall": 0.71
+        },
+        "off_topic": {
+          "abstained": 150,
+          "n": 150
+        },
+        "single": {
+          "all_gold": 148,
+          "attempted": 147,
+          "em": 0.7933333333333333,
+          "f1": 0.886610825340237,
+          "mrr": 0.9866666666666667,
+          "n": 150,
+          "recall": 0.9866666666666667
+        },
+        "unanswerable": {
+          "abstained": 64,
+          "n": 150
+        }
+      },
+      "calls": 1,
+      "faithfulness": 0.8533057851239669,
+      "gained": 26,
+      "joint": {
+        "all": {
+          "NO": 27,
+          "YES": 327
+        },
+        "none": {
+          "NO": 4,
+          "YES": 2
+        },
+        "partial": {
+          "NO": 18,
+          "YES": 20
+        }
+      },
+      "lost": 22,
+      "n": 750,
+      "negatives": 300,
+      "outcomes": {
+        "correct": 518,
+        "distractor": 11,
+        "false_answer": 86,
+        "mismatch": 61,
+        "retrieval_miss": 14,
+        "unsupported": 8,
+        "wrong_abstention": 52
+      },
+      "p50_ms": 456.3846245,
+      "p95_ms": 784.431125,
+      "query_embeddings": 1,
+      "rerank_batches": 1,
+      "rewritten": 0,
+      "supported": 413
+    },
+    "rewrite": {
+      "abstained": 292,
+      "abstention": 0.9733333333333334,
+      "answerable": {
+        "all_gold": 369,
+        "attempted": 227,
+        "em": 0.4088888888888889,
+        "f1": 0.45803121054722884,
+        "mrr": 0.9266666666666666,
+        "n": 450,
+        "recall": 0.8888888888888888
+      },
+      "attempts": 235,
+      "by_mode": {
+        "distractor": {
+          "all_gold": 142,
+          "attempted": 90,
+          "em": 0.5,
+          "f1": 0.5513342331454459,
+          "mrr": 0.92,
+          "n": 150,
+          "recall": 0.9466666666666667
+        },
+        "multi": {
+          "all_gold": 78,
+          "attempted": 70,
+          "em": 0.34,
+          "f1": 0.40065079365079365,
+          "mrr": 0.8733333333333333,
+          "n": 150,
+          "recall": 0.7266666666666667
+        },
+        "off_topic": {
+          "abstained": 150,
+          "n": 150
+        },
+        "single": {
+          "all_gold": 149,
+          "attempted": 67,
+          "em": 0.38666666666666666,
+          "f1": 0.42210860484544693,
+          "mrr": 0.9866666666666667,
+          "n": 150,
+          "recall": 0.9933333333333333
+        },
+        "unanswerable": {
+          "abstained": 142,
+          "n": 150
+        }
+      },
+      "calls": 2.772,
+      "faithfulness": 0.9574468085106383,
+      "gained": 90,
+      "joint": {
+        "all": {
+          "NO": 9,
+          "YES": 206
+        },
+        "none": {
+          "NO": 0,
+          "YES": 0
+        },
+        "partial": {
+          "NO": 1,
+          "YES": 11
+        }
+      },
+      "lost": 128,
+      "n": 750,
+      "negatives": 300,
+      "outcomes": {
+        "correct": 476,
+        "distractor": 0,
+        "false_answer": 8,
+        "mismatch": 34,
+        "retrieval_miss": 6,
+        "unsupported": 3,
+        "wrong_abstention": 223
+      },
+      "p50_ms": 1129.160667,
+      "p95_ms": 1849.285,
+      "query_embeddings": 1.7293333333333334,
+      "rerank_batches": 0,
+      "rewritten": 547,
+      "supported": 225
+    }
+  },
+  "modes": {
+    "distractor": 150,
+    "multi": 150,
+    "off_topic": 150,
+    "single": 150,
+    "unanswerable": 150
+  },
+  "n": 750,
+  "replication": {
+    "configs": {
+      "baseline": {
+        "changed_answers": 0,
+        "changed_rankings": 0,
+        "repeat": {
+          "abstention": 0.72,
+          "em": 0.6622222222222223,
+          "f1": 0.7365603086440257,
+          "mrr": 0.9322222222222222,
+          "recall": 0.8611111111111112
+        },
+        "spread": {
+          "abstention": 0.0,
+          "em": 0.0,
+          "f1": 0.0,
+          "mrr": 0.0,
+          "recall": 0.0
+        }
+      },
+      "grade": {
+        "changed_answers": 0,
+        "changed_rankings": 0,
+        "repeat": {
+          "abstention": 0.9733333333333334,
+          "em": 0.35555555555555557,
+          "f1": 0.39675078726680557,
+          "mrr": 0.9322222222222222,
+          "recall": 0.8611111111111112
+        },
+        "spread": {
+          "abstention": 0.0,
+          "em": 0.0,
+          "f1": 0.0,
+          "mrr": 0.0,
+          "recall": 0.0
+        }
+      },
+      "hybrid": {
+        "changed_answers": 0,
+        "changed_rankings": 0,
+        "repeat": {
+          "abstention": 0.7333333333333333,
+          "em": 0.6755555555555556,
+          "f1": 0.7571446286394163,
+          "mrr": 0.9477777777777778,
+          "recall": 0.8811111111111111
+        },
+        "spread": {
+          "abstention": 0.0,
+          "em": 0.0,
+          "f1": 0.0,
+          "mrr": 0.0,
+          "recall": 0.0
+        }
+      },
+      "rerank": {
+        "changed_answers": 0,
+        "changed_rankings": 0,
+        "repeat": {
+          "abstention": 0.7133333333333334,
+          "em": 0.6755555555555556,
+          "f1": 0.761626156533225,
+          "mrr": 0.9655555555555555,
+          "recall": 0.8877777777777778
+        },
+        "spread": {
+          "abstention": 0.0,
+          "em": 0.0,
+          "f1": 0.0,
+          "mrr": 0.0,
+          "recall": 0.0
+        }
+      },
+      "rewrite": {
+        "changed_answers": 0,
+        "changed_rankings": 0,
+        "repeat": {
+          "abstention": 0.9733333333333334,
+          "em": 0.4088888888888889,
+          "f1": 0.45803121054722884,
+          "mrr": 0.9266666666666666,
+          "recall": 0.8888888888888888
+        },
+        "spread": {
+          "abstention": 0.0,
+          "em": 0.0,
+          "f1": 0.0,
+          "mrr": 0.0,
+          "recall": 0.0
+        }
+      }
+    },
+    "sha256": "fef0e4716c0322841c6317431d38a97a368b5a1197a5e7e2c3dc1d217957d9a3"
+  },
+  "sha256": "e3dedadb44e9788ac2b26f4b5345fcf4edb70d2ed6949b62af67a210d28eaefb",
+  "validation": {
+    "agreement": 0.71,
+    "fn": 0,
+    "fp": 29,
+    "n": 100,
+    "sha256": "a62e9321b4ae0e16c5ddef1319f359c9fedc5d4e9f44271a7001c4e2f95b20ad",
+    "tn": 21,
+    "tp": 50
+  }
+}

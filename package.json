@@ -1,7 +1,7 @@
 {
   "name": "llm-eval-pipeline",
-  "version": "0.1.0",
-  "description": "Offline Self-Evolve pipeline using synthetic data generation — evaluate before/after with Rule+LLM Judge and lm-eval harness in measured workloads.",
+  "version": "0.2.0",
+  "description": "Reproducible RAG ablations with passage-level retrieval, answer metrics and independent evidence judgments.",
   "license": "MIT",
   "homepage": "https://github.com/ianlyoo/llm-eval-pipeline",
   "repository": {
@@ -12,18 +12,12 @@
     "url": "https://github.com/ianlyoo/llm-eval-pipeline/issues"
   },
   "keywords": [
-    "data-generation",
-    "developer-tools",
+    "rag",
     "evaluation",
-    "harness",
-    "llm",
-    "llm-evaluation",
+    "question-answering",
     "llm-judge",
-    "lm-eval-harness",
-    "offline-evaluation",
-    "pytorch",
-    "self-evolution",
-    "synthetic-data"
+    "hotpotqa",
+    "squad"
   ],
   "author": "ianlyoo",
   "type": "module",
